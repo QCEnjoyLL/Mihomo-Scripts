@@ -244,3 +244,6 @@ IP-CIDR6,2001:4860::/32,no-resolve
 IP-CIDR6,2404:6800::/32,no-resolve
 IP-CIDR6,2607:f8b0::/32,no-resolve
 IP-CIDR6,2a00:1450::/32,no-resolve
+
+# Muse
+DOMAIN-SUFFIX,muse.ai
