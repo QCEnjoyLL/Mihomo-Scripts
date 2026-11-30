@@ -64,6 +64,12 @@ proxy-groups:
     type: smart
     interval: 300
     tolerance: 50
+  - name: 自建美国1️⃣
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/United_States.png
+    include-all: true
+    filter: (?i)自建.*美国\s*1️⃣
+    type: smart
+    interval: 300
   - name: 备用机场
     icon: https://img.nloln.de/v2/7gCGBtV.png
     include-all: true
@@ -126,6 +132,21 @@ proxy-groups:
       - 狮城节点
       - 日本节点
       - 韩国节点
+      - DIRECT
+  - name: Antigravity
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Bot.png
+    type: select
+    proxies:
+      - 自建美国1️⃣
+      - 自建节点
+      - 美国节点
+      - 香港节点
+      - 台湾节点
+      - 狮城节点
+      - 日本节点
+      - 韩国节点
+      - 节点选择
+      - 手动切换
       - DIRECT
   - name: 自用Any
     icon: https://piv.cc.cd/file/BQACAgUAAyEGAASLVN5eAAJvRmqxXf9txjKeVtp0BMH9m0V2f_60AALkIgACEd2RVRRewXkFg-5RPQQ.png
@@ -347,6 +368,7 @@ proxy-groups:
     type: select
     proxies:
       - DIRECT
+      - 自建美国1️⃣
       - 节点选择
       - 自费节点
       - Git节点
@@ -529,6 +551,7 @@ proxy-groups:
     icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/United_States.png
     include-all: true
     filter: (?i)美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States
+    exclude-filter: (?i)69
     type: smart
     interval: 300
     tolerance: 50
@@ -628,6 +651,13 @@ rule-providers:
   BanProgramAD:
     url: https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanProgramAD.list
     path: ./ruleset/BanProgramAD.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Antigravity:
+    url: https://gh-proxy.nloln.cn/https://raw.githubusercontent.com/QCEnjoyLL/Mihomo-Scripts/master/Mihomo/Ruleset/Antigravity.list
+    path: ./ruleset/Antigravity.list
     behavior: classical
     interval: 86400
     format: text
@@ -877,6 +907,7 @@ rules:
   - "RULE-SET,BanProgramAD,应用净化"
   #- "RULE-SET,GoogleFCM,谷歌FCM"
   #- "RULE-SET,GoogleCN,全球直连"
+  - "RULE-SET,Antigravity,Antigravity"
   - "RULE-SET,GoogleAccount,谷歌FCM"
   - "RULE-SET,GoogleFCM,谷歌FCM"
   - "RULE-SET,GoogleCN,谷歌FCM"
