@@ -134,7 +134,7 @@ proxy-groups:
       - 韩国节点
       - DIRECT
   - name: Antigravity
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Bot.png
+    icon: https://piv.cc.cd/file/BQACAgUAAyEGAASLVN5eAAJ_ImsNKdS1sPjCqilOKKIL73hsyauDAALGIgACzkloVNFuTTNr_SlQPQQ.png
     type: select
     proxies:
       - 自建美国1️⃣
