@@ -1,13 +1,14 @@
 # NAME: Antigravity
-# 用途: 固定 Antigravity IDE / CLI / Agent 出口
-# 格式: classical / text (配合 rule-providers behavior: classical)
+# 用途: 仅固定 Antigravity App / CLI 核心通信出口
+# 格式: classical / text
 
-DOMAIN,antigravity.google
 DOMAIN-SUFFIX,antigravity.google
-DOMAIN,antigravity-stable.codeiumdata.com
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN,antigravity-unleash.goog
+DOMAIN,aicode.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
-DOMAIN,antigravity-ide-auto-updater-974169037036.us-central1.run.app
-DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
-DOMAIN,edgedl.me.gvt1.com
-DOMAIN,redirector.gvt1.com
+
+# 如默认代理拉更新失败 (ECONNRESET)，取消下面两行注释
+# DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+# DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
