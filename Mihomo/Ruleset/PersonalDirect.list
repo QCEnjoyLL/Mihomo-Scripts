@@ -21,6 +21,9 @@ DOMAIN-SUFFIX,virmach.com
 DOMAIN-SUFFIX,fnos.net
 DOMAIN-SUFFIX,yecaoyun.com
 
+# 加速域名
+DOMAIN-SUFFIX,xingpingcn.top
+
 # Deno/开发服务直连
 DOMAIN-SUFFIX,deno.com
 DOMAIN-SUFFIX,deno.dev
