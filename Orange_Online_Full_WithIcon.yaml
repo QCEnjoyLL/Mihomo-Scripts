@@ -42,7 +42,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
   - name: 下载节点
-    icon: https://img.nloln.de/v2/iI076Cp.png
+    icon: https://piv.cc.cd/file/BQACAgUAAyEGAASLVN5eAAKAb2sRqPmUFR0i0onazhVVYK8aGb7wAAIsJQACVOCJVDwbAloHdGR1PQQ.png
     include-all: true
     filter: (?i)三毛|无限|良心|赔钱
     type: smart
