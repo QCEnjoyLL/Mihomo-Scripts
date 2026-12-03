@@ -88,13 +88,13 @@ proxy-groups:
     type: smart
     interval: 300
   - name: 自建荷兰1️⃣
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/United_States.png
+    icon: https://piv.cc.cd/file/BQACAgUAAyEGAASLVN5eAAKAbmsRqHIBwnU0xaPsxDvupvxZBcOTAAIrJQACVOCJVGiU-pm5PaQTPQQ.jpg
     include-all: true
     filter: (?i)自建.*荷兰\s*1️⃣
     type: smart
     interval: 300
   - name: 自建日本1️⃣
-    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/United_States.png
+    icon: https://testingcf.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Japan.png
     include-all: true
     filter: (?i)自建.*日本\s*1️⃣
     type: smart
