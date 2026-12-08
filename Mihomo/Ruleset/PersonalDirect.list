@@ -7,7 +7,7 @@ DOMAIN,ipw.cn
 # PT/下载站直连
 DOMAIN-SUFFIX,gay-torrents.net
 DOMAIN-SUFFIX,gay-torrents.org
-DOMAIN-SUFFIX,gaytor.rent
+# DOMAIN-SUFFIX,gaytor.rent
 DOMAIN-SUFFIX,m-team.cc
 DOMAIN-SUFFIX,torrentleech.cc
 DOMAIN,pt.soulvoice.club
